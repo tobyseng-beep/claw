@@ -1,5 +1,1 @@
-# cognichip-sjsu
-hackathon
-# claw
-# claw
-# claw
+#open cv claw control project
